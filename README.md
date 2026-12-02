@@ -1,1 +1,0 @@
-# Autoevaluaci-n-Psicolog-a
